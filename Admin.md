@@ -22,7 +22,7 @@
     - [x] Import Employee Loan Data
     - [ ] Export Single Page Payslips
   - References Management
-    - Government Tables
+    - [Government Tables](https://github.com/vgdagpin/Aerish-Docs/wiki/Admin-%E2%80%90-References-%E2%80%90-Government-Table)
       - [x] Tax Table
       - [x] Philhealth
       - [x] SSS
