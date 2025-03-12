@@ -44,7 +44,7 @@
     - [x] Reports Designer
     - [x] Reports Viewer
 - Employee
-  - SSO to E-Portal
+  - [SSO to E-Portal](https://github.com/vgdagpin/Aerish-Docs/wiki/Admin-%E2%80%90-Employee-%E2%80%90-SSO-to-E%E2%80%90Portal)
     - [x] Login as Admin
     - [x] Login as Employee
   - Personal
