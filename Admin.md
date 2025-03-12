@@ -11,7 +11,7 @@
     - [x] Manage Role
     - [x] Manage Group
     - [x] Manage User/Group Access
-  - Jobs
+  - [Jobs](https://github.com/vgdagpin/Aerish-Docs/wiki/Admin-%E2%80%90-Jobs)
     - [x] Batch Calculate Pay Run
     - [x] Rollback Calculate Pay Run
     - [x] Clone Person
