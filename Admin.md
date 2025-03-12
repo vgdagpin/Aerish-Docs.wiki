@@ -27,7 +27,7 @@
       - [x] Philhealth
       - [x] SSS
       - [ ] Table Mappings
-    - [x] Pay Runs
+    - [x] [Pay Runs](https://github.com/vgdagpin/Aerish-Docs/wiki/Admin-%E2%80%90-References-%E2%80%90-Pay-Runs)
     - [x] Shift
     - [x] Earnings
     - [x] Deductions
