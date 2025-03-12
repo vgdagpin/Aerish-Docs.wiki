@@ -7,7 +7,7 @@
 ### Features and Progress
 
 - [Admin](#admin)
-  - [Authentication](#admin-auth)
+  - [Authentication](https://github.com/vgdagpin/Aerish-Docs/wiki/Authentication)
     - [ ] [Login with Username/Password]()
     - [x] [Login with Google]()
     - [x] [Login with Facebook]()
