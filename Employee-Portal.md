@@ -1,23 +1,23 @@
-- [Authentication]()
-  - [x] [Login with Username and Password]()
-- [Dashboard]()
-  - [x] [Attendance Calendar]()
-  - [x] [Time-In / Time-Out]()
-  - [ ] [Inbox]()
-- [Payroll]()
-  - [x] [Payslip Viewer]()
-  - [ ] [Taxation]()
-    - [ ] [Annualization]()
-    - [ ] [Taxslip]()
-  - [Time Tracking]()
-    - [x] [Attendance]()
-    - [ ] [Overtime]()
-    - [ ] [Leave Dashboard]()
-    - [ ] [Shift]()
-  - [Reports]()
-    - [ ] [Contribution Certificate]()
-    - [ ] [Load Deduction Report]()
-    - [ ] [Employment Certificate]()
-  - [Helpdesk]()
-    - [ ] [Questions]()
-    - [ ] [My Queries]()
+- Authentication
+  - [x] Login with Username and Password
+- Dashboard
+  - [x] Attendance Calendar
+  - [x] Time-In / Time-Out
+  - [ ] Inbox
+- Payroll
+  - [x] Payslip Viewer
+  - [ ] Taxation
+    - [ ] Annualization
+    - [ ] Taxslip
+  - Time Tracking
+    - [x] Attendance
+    - [ ] Overtime
+    - [ ] Leave Dashboard
+    - [ ] Shift
+  - Reports
+    - [ ] Contribution Certificate
+    - [ ] Load Deduction Report
+    - [ ] Employment Certificate
+  - Helpdesk
+    - [ ] Questions
+    - [ ] My Queries
