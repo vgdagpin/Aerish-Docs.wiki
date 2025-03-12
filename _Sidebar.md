@@ -1,11 +1,3 @@
-<div align="center">
-    <h1>Aerish</h1>
-
-    Multi tenant and cloud-born Payroll System
-</div>
-
-### Features and Progress
-
 - [Admin](#admin)
   - [Authentication](#admin-auth)
     - [ ] [Login with Username/Password]()
@@ -110,7 +102,5 @@
     - [Helpdesk]()
       - [ ] [Questions]()
       - [ ] [My Queries]()
-
-## Admin <a href="admin"></a>
 
 
