@@ -1,5 +1,5 @@
 ## Manage Role
-The quick brown fox jumps over the lazy dog
+This will be the admin page to control access to the system
 - #### SuperAdmin
 > <samp>With access to everything!</samp>
 
