@@ -7,7 +7,7 @@ This will be the admin page to control access to the system
 > <samp>Can only access client admin<samp>
 
 - #### EPortal_Approver
-> <samp>Member will automatically gets access to all approvals, you can create your own groups with granular setup for permissions either to allow or not<samp>
+> <samp>Members automatically get access to all approvals. You can also create custom groups with granular permission settings to allow or restrict access as needed.<samp>
 
 - #### EPortal_NormalUser
 > <samp>Just a normal user that has access to basic needs for employee</samp>
