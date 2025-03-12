@@ -1,5 +1,8 @@
 Admin screen to control batch processing
 
+![image](https://github.com/user-attachments/assets/e4ab0b1e-efde-43ee-a3a1-3ad2e468a348)
+
+
 ### Calculate Pay Run (Job 1000)
 > After setting up all employee data (e.g., timesheets, earnings, and deductions), either through import or manually via the Employee Admin Screen, this job will calculate the pay run for a specific period—either for a specific employee, a group of employees, or all the employees.
 
